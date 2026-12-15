@@ -22,7 +22,7 @@
 
 ## 👨‍💻 About Me
 
-I'm **Monu Sharma**, a **Mobile Application Developer** with **4+ years of experience** building scalable, high-performance applications.
+I'm **Monu Sharma**, a **Mobile Application Developer** with **5 years of experience** building scalable, high-performance applications.
 
 - 📱 Built **15+ applications from scratch** for **Mobile, Tablet, and POS** devices  
 - 🏛️ Domain experience: **Government, Enterprise, Retail, Lottery Gaming**  
